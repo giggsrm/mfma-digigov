@@ -1,0 +1,25 @@
+@media (max-width:1100px){
+  .site-header__navigation{gap:1rem}.primary-nav{gap:1rem}.header-action{padding-inline:.8rem}
+  .hero__inner{grid-template-columns:minmax(0,.9fr) minmax(490px,1.1fr);gap:2rem}.hero__mockup{transform:scale(.92);transform-origin:center right}
+}
+@media (max-width:992px){
+  .site-header__inner{height:76px}.js .menu-toggle{display:flex}.site-header__navigation{background:var(--color-white);border-bottom:1px solid var(--color-border);box-shadow:var(--shadow-md);left:0;padding:1rem;position:absolute;top:100%;width:100%}.js .site-header__navigation{display:none}.js .site-header__navigation.is-open{display:flex}.primary-nav{align-items:stretch;flex:1}.primary-nav a{align-items:center;display:flex;min-height:44px}.primary-nav a::after{display:none}
+  .hero{min-height:auto}.hero__inner{grid-template-columns:1fr;min-height:auto;padding-block:5rem}.hero__content{max-width:650px}.hero__mockup{justify-self:center;max-width:720px;transform:none;width:100%}.flag-shape--green,.flag-shape--white,.flag-shape--gold{left:45%;opacity:.7}
+  .about-grid,.mscoa-grid,.support-grid{gap:3rem}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-card:last-child{grid-column:1/-1;max-width:calc(50% - 1rem);justify-self:center}.site-footer__grid{grid-template-columns:repeat(2,1fr)}.site-footer__legal{grid-template-columns:1fr}.site-footer__legal p{order:3}.locale{justify-self:start}
+}
+@media (max-width:768px){
+  :root{--section-space:4.3rem}
+  .government-bar__inner{justify-content:center}.government-bar nav{display:none}
+  .brand__treasury span{display:none}.brand__divider{height:40px}.brand__mfma strong{font-size:1.15rem}
+  .site-header__navigation.is-open{align-items:stretch;display:flex;flex-direction:column}.primary-nav{align-items:stretch;flex-direction:column;gap:0}.header-action{align-self:stretch}
+  .hero__inner{padding-block:4rem}.hero__content{text-align:left}.hero__lead{font-size:.9rem}.flag-shape--red,.flag-shape--blue{opacity:.6}.flag-shape--white,.flag-shape--green,.flag-shape--gold{left:34%;width:80%}
+  .browser-mockup{border-width:6px}.search-app{grid-template-columns:105px 1fr}.search-app__rail a:nth-of-type(n+3){display:none}.app-actions span:nth-child(n+3){display:none}
+  .about-grid,.mscoa-grid,.support-grid{grid-template-columns:1fr}.about-copy{max-width:650px}.feature-grid{gap:1rem}.section-header{align-items:flex-start;flex-direction:column;margin-bottom:2.3rem}.resource-grid{gap:1rem}.news-grid{grid-template-columns:1fr}.news-card:last-child{grid-column:auto;max-width:none}.news-card{max-width:560px;width:100%;justify-self:center}.support-card{min-height:320px}.site-footer__grid{gap:3rem 2rem}.site-footer__legal nav{flex-wrap:wrap}
+}
+@media (max-width:520px){
+  .government-bar{font-size:.54rem}.site-header__inner{height:70px}.brand{gap:.55rem}.brand__treasury img{height:36px;width:31px}.brand__mfma small{font-size:.44rem}.menu-toggle{height:42px;width:42px}
+  .hero{background-position:40% center}.hero__inner{padding-block:3.5rem}.hero h1{font-size:clamp(2.45rem,12vw,3.25rem)}.hero .button-group,.support-details .button-group{align-items:stretch;flex-direction:column}.hero .button,.support-details .button{width:100%}
+  .hero__mockup{border-radius:13px}.browser-mockup__topbar{height:39px;padding-inline:.65rem}.app-brand{font-size:.62rem}.app-brand small{display:none}.app-actions span:nth-child(n+2){display:none}.search-app{grid-template-columns:1fr;min-height:300px}.search-app__rail{display:none}.search-app__main{padding:.9rem}.search-app__main h2{font-size:1.15rem}.demo-search__row{align-items:stretch;flex-direction:column}.demo-search button{min-height:36px}
+  .feature-grid,.resource-grid{grid-template-columns:1fr}.feature-card{min-height:auto}.resource-card{min-height:230px;padding:1.6rem}.site-footer__grid{grid-template-columns:1fr}.site-footer__legal nav{gap:1rem}
+}
+@media (max-width:380px){.brand__treasury{display:none}.brand__divider{display:none}.feature-card{padding:1.2rem}.button{padding-inline:1rem}}

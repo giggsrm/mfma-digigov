@@ -1,0 +1,11 @@
+.container{margin-inline:auto;max-width:calc(var(--container-width) + 2rem);padding-inline:1rem;width:100%}
+.container--wide{max-width:calc(var(--container-wide) + 2rem)}
+.section{padding-block:var(--section-space)}
+.section--muted{background:var(--color-background)}
+.section-header{align-items:flex-end;display:flex;gap:2rem;justify-content:space-between;margin-bottom:3rem}
+.section-header p{margin-top:.65rem}
+.button-group{align-items:center;display:flex;flex-wrap:wrap;gap:1rem}
+.about-grid,.mscoa-grid,.support-grid{align-items:center;display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,8vw,7rem)}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}

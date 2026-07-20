@@ -1,0 +1,10 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body,h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
+ul[role="list"],ol[role="list"]{list-style:none}
+body{min-height:100vh;text-rendering:optimizeSpeed}
+img,picture{display:block;max-width:100%}
+input,button,textarea,select{font:inherit}
+button{border:0}
+a:not([class]){text-decoration-skip-ink:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
